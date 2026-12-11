@@ -1,4 +1,4 @@
->## Exp 8: Reproducing an Image Using Prompts for Image Generation
+# Exp 8: Reproducing an Image Using Prompts for Image Generation
 
 # Date : 11-12-2026
 # Reg. No :  212225040014
